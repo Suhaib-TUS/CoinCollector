@@ -6,7 +6,7 @@ public class GameManager : NetworkBehaviour
 {
     public static GameManager Instance;
 
-    [SerializeField] private int coinsToWin = 6;
+    [SerializeField] private int coinsToWin = 16;
 
     public NetworkVariable<bool> GameOver =
         new NetworkVariable<bool>(
